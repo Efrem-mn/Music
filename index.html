@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Music Player</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script src="https://unpkg.com/wavesurfer.js@7"></script>
+</head>
+<body>
+  <div class="hero">
+    <div class="music">
+      <p>Artist: Ice Cube</p>
+      <h1>Hello</h1>
+      <div class="track">
+        <img src="play-button.png" alt="Play Button" />
+        <div id="waveform"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const wavesurfer = WaveSurfer.create({
+      container: '#waveform',
+      waveColor: '#555',
+      progressColor: '#383351',
+      height: 80,
+      barWidth: 2,
+    });
+
+    wavesurfer.load('media/Ice Cube  Hello  Official Video');
+  </script>
+</body>
+</html>
